@@ -1,6 +1,6 @@
 ![RiseOfFoundersv1: Machine learning in Python](https://i.imgur.com/b3SCmGT.png)
 
-# Redka
+# Projecteur
 
 RiseOfFoundersv1 is a machine-learning based conversational dialog engine built in
 Python which makes it possible to generate responses based on collections of
